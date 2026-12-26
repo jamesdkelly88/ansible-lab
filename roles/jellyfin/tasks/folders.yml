@@ -21,6 +21,7 @@
     path: "{{ media_root }}"
     src: "LABEL={{ disk_label }}"
     fstype: ext4
+    opts: defaults,nofail,errors=remount-ro,x-systemd.device-timeout=5s
     state: mounted
   become: true
 

@@ -31,7 +31,7 @@
 │   │   └── vars
 │   │       └── main.yml                         #  <-- variables associated with this role
 │   └── another-role
-├── .env                                         # environment variables file (not committed) - load with: source .env
+├── .env                                         # environment variables file (not committed)
 ├── .gitignore                                   # exclude .env from version control
 ├── ansible.cfg                                  # ansible configuration - sets inventory and connection properties
 ├── playbook.yml                                 # ansible playbook at top level of repository
@@ -66,6 +66,8 @@ Verify: `ansible-galaxy collections list`
 ### Required environment variables:
 
 - BWS_ACCESS_TOKEN - Bitwarden Secrets Manager token
+
+Load from `.env` with `export $(cat .env | xargs)`
 
 ### Check inventory
 

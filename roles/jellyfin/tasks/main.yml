@@ -1,8 +1,5 @@
 ---
-# mount 2nd disk
 - ansible.builtin.include_tasks: folders.yml
-- ansible.builtin.include_tasks: install.yml
-- ansible.builtin.include_tasks: backups.yml
-
-# config
+# - ansible.builtin.include_tasks: install.yml
+# - ansible.builtin.include_tasks: backups.yml
 # ssl (for browsers)
