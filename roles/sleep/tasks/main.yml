@@ -1,1 +1,4 @@
-- ansible.builtin.include_tasks: "{{ 'windows' if 'winssh' in group_names else ('firecracker' if 'firecracker_vms' in group_names else 'default') }}.yml"
+- name: Sleep host if Always On is not Y
+  ansible.builtin.include_tasks: 
+    file: "{{ 'windows' if 'winssh' in group_names else ('firecracker' if 'firecracker_vms' in group_names else 'default') }}.yml"
+  when: always_on != "y"
